@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard público - TecnoPhone</title>
+  <link rel="stylesheet" href="static/style.css">
+  <script src="static/admin.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="logo">TecnoPhone</div>
+  <nav class="nav-links" id="nav">
+    <a href="index.html">Inicio</a>
+    <a href="Samsung.html">Samsung</a>
+    <a href="Apple.html">Apple</a>
+    <a href="Xiaomi.html">Xiaomi</a>
+    <span id="nav-auth">
+      <a href="#" class="nav-btn outline" onclick="abrirCarritoLateral(true)">🛒 Carrito (<span id="cart-count">0</span>)</a>
+      <a href="#" class="nav-btn outline" onclick="abrirLoginRapido()">Iniciar sesión</a>
+    </span>
+  </nav>
+</header>
+
+<main class="page">
+  <section class="public-dashboard-intro">
+    <span class="drawer-eyebrow">Información general</span>
+    <h1>Dashboard de TecnoPhone Store</h1>
+    <p>Consulta el estado general del catálogo y la disponibilidad de celulares. Esta sección es visible para todos los visitantes.</p>
+  </section>
+
+  <section class="admin-hero public-dashboard">
+    <div class="admin-panel">
+      <span class="drawer-eyebrow">Resumen actualizado</span>
+      <h2>Estado de la tienda</h2>
+      <p>Los datos se actualizan de acuerdo con los productos registrados en la página.</p>
+      <div class="admin-kpis">
+        <div class="kpi-card"><p class="label">Productos</p><p class="value" id="stat-productos">0</p></div>
+        <div class="kpi-card"><p class="label">Stock total</p><p class="value" id="stat-stock">0</p></div>
+        <div class="kpi-card"><p class="label">Productos activos</p><p class="value" id="stat-activos">0</p></div>
+        <div class="kpi-card"><p class="label">Bajo stock</p><p class="value" id="stat-bajo-stock">0</p></div>
+        <div class="kpi-card"><p class="label">En el carrito</p><p class="value" id="stat-carrito">0</p></div>
+      </div>
+      <div class="admin-actions">
+        <a href="catalogo.html" class="admin-btn">Ver catálogo</a>
+        <a href="admin.html" class="admin-btn secondary">Ir al CRUD</a>
+      </div>
+    </div>
+    <div class="admin-small-card live-card">
+      <div class="box">
+        <p>Productos por marca</p>
+        <div class="marcas-resumen" id="marcas-resumen"></div>
+      </div>
+      <div class="box live-now">
+        <p>Disponibilidad</p>
+        <strong>Catálogo en línea</strong>
+        <span>Marcas: <b>Samsung, Apple y Xiaomi</b></span>
+        <span>Acceso: <b>Público</b></span>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 TecnoPhone Store — Dashboard público</footer>
+</body>
+</html>

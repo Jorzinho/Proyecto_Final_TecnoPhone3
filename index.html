@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoPhone Store</title>
+    <link rel="stylesheet" href="static/style.css">
+    <script src="static/admin.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="logo">TecnoPhone</div>
+    <nav class="nav-links" id="nav">
+        <a href="#" onclick="showPage('home')">Inicio</a>
+        <a href="#" onclick="irAMarcas()">Marcas</a>
+        <span id="nav-auth">
+            <a href="#" class="nav-btn outline" onclick="abrirCarritoLateral(true)">🛒 Carrito (<span id="cart-count">0</span>)</a>
+            <a href="#" class="nav-btn outline" onclick="showPage('login')">Iniciar sesión</a>
+            <a href="#" class="nav-btn" onclick="showPage('registro')">Registrarse</a>
+        </span>
+    </nav>
+</header>
+
+<main class="page">
+    <div class="page-section active" id="page-home">
+        <section class="hero hero-store">
+            <div class="hero-content hero-content-wide">
+                <span class="hero-chip">Nuevo catálogo 2026</span>
+                <h1>Celulares premium con compra rápida y carrito lateral</h1>
+                <p>Elige entre Samsung, Apple y Xiaomi. Revisa modelos, precios y stock desde una tienda más moderna y ordenada.</p>
+                <div class="hero-actions">
+                    <a href="#marcas" class="btn-primary" onclick="irAMarcas()">Ver marcas</a>
+                    <a href="#" class="btn-secondary" onclick="abrirCarritoLateral(true)">Abrir carrito</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-strip" aria-label="Beneficios TecnoPhone">
+            <div><strong>🚚 Envío rápido</strong><span>A todo el Perú</span></div>
+            <div><strong>🛡️ Garantía</strong><span>Equipos verificados</span></div>
+            <div><strong>💳 Pago seguro</strong><span>Compra protegida</span></div>
+            <div><strong>🔥 Ofertas</strong><span>Modelos destacados</span></div>
+        </section>
+
+        <section class="productos brand-filter-panel" id="marcas">
+            <span class="drawer-eyebrow">Filtro por marca</span>
+            <h2>Elige tu marca favorita</h2>
+            <p class="sub">Toca una marca para ver solo sus celulares disponibles.</p>
+            <div class="brand-chip-grid">
+                <a class="brand-tile" href="Samsung.html">
+                    <img src="img/S11 Samsung Wonder Of Nature.jpg" alt="Samsung">
+                    <div><span>Marca</span><strong>Samsung</strong><p>Galaxy S y Galaxy A</p></div>
+                </a>
+                <a class="brand-tile" href="Xiaomi.html">
+                    <img src="img/Xiaomi.jpg" alt="Xiaomi">
+                    <div><span>Marca</span><strong>Xiaomi</strong><p>Ultra, Redmi y T Series</p></div>
+                </a>
+                <a class="brand-tile" href="Apple.html">
+                    <img src="img/Apple inc _ Apple computer logo, Apple logo design, Apple wallpaper iphone.jpg" alt="Apple">
+                    <div><span>Marca</span><strong>Apple</strong><p>iPhone Pro y modelos base</p></div>
+                </a>
+            </div>
+        </section>
+
+        <section class="productos">
+            <h2>Marcas destacadas</h2>
+            <p class="sub">Accesos directos al catálogo por marca</p>
+            <div class="cards">
+                <div class="card brand-card">
+                    <img src="img/S11 Samsung Wonder Of Nature.jpg" alt="Samsung">
+                    <div class="card-body">
+                        <p class="marca">Samsung</p>
+                        <h3>Samsung Galaxy</h3>
+                        <p>Modelos Samsung.</p>
+                        <a href="Samsung.html" class="card-btn">Marca Samsung</a>
+                    </div>
+                </div>
+                <div class="card brand-card featured-brand">
+                    <img src="img/Xiaomi.jpg" alt="Xiaomi 15 Ultra">
+                    <div class="card-body">
+                        <p class="marca">Xiaomi</p>
+                        <h3>Xiaomi</h3>
+                        <p>Modelos Xiaomi.</p>
+                        <a href="Xiaomi.html" class="card-btn">Marca Xiaomi</a>
+                    </div>
+                </div>
+                <div class="card brand-card">
+                    <img src="img/Apple inc _ Apple computer logo, Apple logo design, Apple wallpaper iphone.jpg" alt="Apple">
+                    <div class="card-body">
+                        <p class="marca">Apple</p>
+                        <h3>Apple iPhone</h3>
+                        <p>Modelos iPhone.</p>
+                        <a href="Apple.html" class="card-btn">Marca Apple</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo-grid">
+            <div class="promo-card main-promo">
+                <span class="drawer-eyebrow">Compra inteligente</span>
+                <h2>Tu carrito ahora aparece en la barra lateral</h2>
+                <p>Cuando agregas un producto se muestra con imagen, cantidad, precio y total, estilo tienda moderna.</p>
+                <button class="btn-primary" onclick="abrirCarritoLateral(true)">Probar carrito</button>
+            </div>
+        </section>
+
+        <div class="cta-banner">
+            <div>
+                <h2>¿Primera vez en TecnoPhone?</h2>
+                <p>Crea tu cuenta gratis para agregar productos al carrito y finalizar compras.</p>
+            </div>
+            <div class="cta-btns">
+                <a href="#" class="btn-primary" onclick="showPage('registro')">Crear cuenta</a>
+                <a href="#" class="btn-secondary" onclick="showPage('login')">Ya tengo cuenta</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-section" id="page-registro">
+        <div class="split">
+            <div class="visual" style="background-image:url('img/Purple Space Phone Free Logo .png');">
+                <div class="visual-text">
+                    <p>Regístrate gratis y empieza a disfrutar de envíos rápidos, garantía oficial y las mejores ofertas.</p>
+                    <div class="badge-row"><span class="badge">Gratis</span><span class="badge">Sin tarjeta</span><span class="badge">Seguro</span></div>
+                </div>
+            </div>
+            <div class="form-side">
+                <div class="form-header"><h2>Crear cuenta</h2><p>Completa los datos para registrarte</p></div>
+                <div class="field"><label>Nombre completo</label><input type="text" id="reg-nombre" placeholder="Ej: Juan Pérez"></div>
+                <div class="field"><label>Correo o usuario</label><input type="text" id="reg-usuario" placeholder="Ej: correo@ejemplo.com"></div>
+                <div class="field"><label>Contraseña</label><input type="password" id="reg-password" placeholder="Mínimo 4 caracteres"></div>
+                <div class="field"><label>Confirmar contraseña</label><input type="password" id="reg-password2" placeholder="Repite tu contraseña"></div>
+                <button class="btn-main" onclick="registrar()">Crear cuenta</button>
+                <p class="msg-error" id="reg-error"></p><p class="msg-ok" id="reg-ok"></p>
+                <p class="form-switch">¿Ya tienes cuenta? <a onclick="showPage('login')">Inicia sesión</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-section" id="page-login">
+        <div class="split">
+            <div class="visual" style="background-image:url('img/Purple Space Phone Free Logo .png');">
+                <div class="visual-text">
+                    <p>Accede a tu cuenta para usar el carrito, guardar productos y finalizar tus compras.</p>
+                    <div class="badge-row"><span class="badge">Envío gratis</span><span class="badge">Garantía oficial</span><span class="badge">Pago seguro</span></div>
+                </div>
+            </div>
+            <div class="form-side">
+                <div class="form-header"><h2>Iniciar sesión</h2><p>Bienvenido de vuelta a TecnoPhone</p></div>
+                <div class="field"><label>Correo o usuario</label><input type="text" id="login-usuario" placeholder="Ej: jorzinho@gmail.com"></div>
+                <div class="field"><label>Contraseña</label><input type="password" id="login-password" placeholder="••••••••"></div>
+                <button class="btn-main" onclick="iniciarSesion()">Ingresar</button>
+                <p class="msg-error" id="login-error"></p>
+                <div class="intentos-bar"><p class="intentos-label" id="intentos-label">Intentos restantes: 3 de 3</p><div class="bar-bg"><div class="bar-fill" id="bar-fill" style="width:100%; background:#00ff99;"></div></div></div>
+                <p class="form-switch">¿No tienes cuenta? <a onclick="showPage('registro')">Regístrate gratis</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-section" id="page-dashboard">
+        <div class="welcome-banner"><div class="avatar" id="dash-avatar">J</div><div class="welcome-text"><h1 id="dash-nombre">Hola 👋</h1><p id="dash-usuario">Usuario</p><div class="success-tag"><span class="dot"></span>Sesión iniciada correctamente</div></div></div>
+        <div class="stats">
+            <div class="stat-card"><p class="label">Productos en carrito</p><p class="value" id="dash-cart-count">0</p><p class="sub">Actualizado en tiempo real</p></div>
+            <div class="stat-card"><p class="label">Total acumulado</p><p class="value" id="dash-cart-total">S/ 0</p><p class="sub">Según tu carrito actual</p></div>
+            <div class="stat-card"><p class="label">Tipo de cuenta</p><p class="value" id="dash-role">Cliente</p><p class="sub">Acceso según tu usuario</p></div>
+        </div>
+        <button class="logout-btn" onclick="logout()">Cerrar sesión</button>
+    </div>
+
+    <div class="page-section" id="page-cart">
+        <section class="productos">
+            <h2>Mi carrito</h2><p class="sub">Tus celulares seleccionados están aquí.</p>
+            <div class="cart-items" id="cart-items"></div>
+            <div class="cart-footer"><div class="cart-total">Total: <span id="cart-total">S/ 0</span></div><button class="btn-primary" id="checkout-button" onclick="checkout()">Finalizar compra</button></div>
+        </section>
+        <div style="text-align:center; margin-top: 24px;"><a href="#" class="btn-secondary" onclick="showPage('home')">Seguir comprando</a></div>
+    </div>
+
+    <div class="page-section" id="page-bloqueado">
+        <div class="blocked-box"><div style="font-size:54px; margin-bottom:16px;">🚫</div><h1>Sistema Bloqueado</h1><p>Superaste el máximo de intentos permitidos.</p></div>
+        <div style="text-align:center;"><a href="#" class="btn-secondary" onclick="reiniciar()">Volver al inicio</a></div>
+    </div>
+</main>
+<footer>© 2026 TecnoPhone Store — Lima, Perú</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xiaomi - TecnoPhone Store</title>
+    <link rel="stylesheet" href="static/style.css">
+    <script src="static/admin.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="logo">TecnoPhone</div>
+    <nav class="nav-links" id="nav">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#marcas">Marcas</a>
+        <a href="Samsung.html">Samsung</a>
+        <a href="Apple.html">Apple</a>
+        <a href="Xiaomi.html">Xiaomi</a>
+        <span id="nav-auth">
+            <a href="#" class="nav-btn outline" onclick="abrirCarritoLateral(true)">🛒 Carrito (<span id="cart-count">0</span>)</a>
+            <a href="#" class="nav-btn outline" onclick="abrirLoginRapido()">Iniciar sesión</a>
+            <a href="index.html#registro" class="nav-btn">Registrarse</a>
+        </span>
+    </nav>
+</header>
+<main class="page">
+    <section class="brand-page-hero">
+        <div>
+            <span class="hero-chip">Marca Xiaomi</span>
+            <h1>Celulares Xiaomi</h1>
+            <p>Modelos Ultra, Redmi y T Series disponibles. Agrega productos al carrito lateral iniciando sesión.</p>
+            <div class="hero-actions">
+                <a href="index.html#marcas" class="btn-secondary">Cambiar marca</a>
+                <a href="#" class="btn-primary" onclick="abrirCarritoLateral(true)">Ver carrito</a>
+            </div>
+        </div>
+        <img src="img/Xiaomi.jpg" alt="Xiaomi">
+    </section>
+    <section class="productos">
+        <h2>Celulares Xiaomi</h2>
+        <p class="sub">Catálogo filtrado automáticamente por marca.</p>
+        <div class="cards" id="catalogo-marca" data-marca="Xiaomi"></div>
+    </section>
+    <div style="text-align:center; margin-top: 28px;"><a href="index.html" class="btn-secondary">← Volver a Inicio</a></div>
+</main>
+<footer>© 2026 TecnoPhone Store — Lima, Perú</footer>
+</body>
+</html>
